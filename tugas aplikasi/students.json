@@ -1,0 +1,16 @@
+[
+  {
+    "nim": "241011401127",
+    "name": "Bagus Ramadani",
+    "email": "bagus@gmail.com",
+    "jurusan": "Teknik Informatika",
+    "created_at": "2025-12-16T15:55:42.917755"
+  },
+  {
+    "nim": "241011402069",
+    "name": "Mhd. Alif Fachrozi",
+    "email": "alif@gmail.com",
+    "jurusan": "Teknik Informatika",
+    "created_at": "2025-12-16T15:55:00.266143"
+  }
+]
